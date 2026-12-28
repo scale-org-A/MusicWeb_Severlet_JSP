@@ -1,0 +1,219 @@
+.player-page {
+    display: grid;
+    gap: 18px;
+}
+
+.player-page .player-hero,
+.player-page .player-panel {
+    background: rgba(18, 18, 18, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 24px;
+    box-shadow: 0 22px 44px rgba(0, 0, 0, 0.32);
+}
+
+.player-page .player-hero {
+    display: grid;
+    grid-template-columns: minmax(320px, 440px) minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    padding: 28px;
+    background:
+        radial-gradient(circle at top left, rgba(77, 163, 255, 0.16), transparent 30%),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.03), rgba(18, 18, 18, 0.96));
+}
+
+.player-page .player-artwork {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player-page .glow-ring {
+    position: absolute;
+    width: 112%;
+    aspect-ratio: 1 / 1;
+    border-radius: 999px;
+    background: radial-gradient(circle, rgba(77, 163, 255, 0.22) 0%, rgba(77, 163, 255, 0.02) 55%, transparent 72%);
+    opacity: 0.55;
+    transform: scale(0.98);
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.player-page .cover-image {
+    position: relative;
+    width: min(100%, 360px);
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 28px;
+    box-shadow: 0 26px 52px rgba(0, 0, 0, 0.38);
+}
+
+.player-page .rotate {
+    animation: spin 9s linear infinite;
+}
+
+.player-page .wave-active {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.player-page .track-title {
+    margin: 10px 0 12px;
+    font-size: clamp(2rem, 4vw, 4.4rem);
+    line-height: 0.95;
+    font-weight: 800;
+}
+
+.player-page .track-context,
+.player-page .track-artists {
+    margin: 0;
+    color: #d6d6d6;
+}
+
+.player-page .track-context {
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.player-page .track-artists {
+    margin-top: 8px;
+    color: #b3b3b3;
+    font-size: 1rem;
+}
+
+.player-page .player-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.player-page .audio-shell {
+    margin-top: 24px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.player-page audio {
+    width: 100%;
+}
+
+.player-page .track-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.player-page .track-stats .stat-card {
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.player-page .track-stats .stat-card span {
+    display: block;
+    color: #9f9f9f;
+    font-size: 0.82rem;
+}
+
+.player-page .track-stats .stat-card strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.05rem;
+}
+
+.player-page .player-grid {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 18px;
+}
+
+.player-page .player-panel {
+    padding: 22px;
+}
+
+.player-page .panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.player-page .panel-head h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.player-page .panel-head span,
+.player-page .panel-copy {
+    color: #b3b3b3;
+}
+
+.player-page .panel-copy {
+    margin-bottom: 18px;
+}
+
+.player-page .like-form {
+    display: flex;
+}
+
+.player-page .pill-button.unlike {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.player-page .login-note {
+    padding: 16px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #d3d3d3;
+}
+
+.player-page .login-note a {
+    color: #4da3ff;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.player-page .comment-panel {
+    min-height: 420px;
+}
+
+.player-page .comment-panel .comment-section {
+    margin-top: 8px;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 1080px) {
+    .player-page .player-hero,
+    .player-page .player-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .player-page .player-artwork {
+        order: -1;
+    }
+}
+
+@media (max-width: 720px) {
+    .player-page .player-hero,
+    .player-page .player-panel {
+        padding: 18px;
+        border-radius: 20px;
+    }
+
+    .player-page .track-stats {
+        grid-template-columns: 1fr;
+    }
+}

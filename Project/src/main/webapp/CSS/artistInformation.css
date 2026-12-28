@@ -1,0 +1,342 @@
+.artist-detail-page {
+    color: #f5f5f5;
+}
+
+.artist-detail-page .artist-hero {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 24px;
+    margin-bottom: 22px;
+}
+
+.artist-detail-page .artist-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 28px;
+    padding: 14px;
+    background: linear-gradient(160deg, rgba(77, 163, 255, 0.24), rgba(255, 255, 255, 0.04));
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.artist-detail-page .artist-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+    display: block;
+}
+
+.artist-detail-page .artist-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0 0;
+    color: #d2e7ff;
+    font-weight: 700;
+}
+
+.artist-detail-page .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.artist-detail-page .follow-form {
+    margin: 0;
+}
+
+.artist-detail-page .follow-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    font-weight: 800;
+}
+
+.artist-detail-page .follow-state.followed {
+    background: rgba(77, 163, 255, 0.16);
+    color: #dff0ff;
+    border: 1px solid rgba(77, 163, 255, 0.26);
+}
+
+.artist-detail-page .artist-stats {
+    margin-bottom: 20px;
+}
+
+.artist-detail-page .feedback-banner {
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    font-weight: 700;
+}
+
+.artist-detail-page .feedback-banner.success {
+    background: rgba(77, 163, 255, 0.12);
+    color: #dff0ff;
+    border: 1px solid rgba(77, 163, 255, 0.24);
+}
+
+.artist-detail-page .feedback-banner.error {
+    background: rgba(255, 107, 107, 0.12);
+    color: #ffdede;
+    border: 1px solid rgba(255, 107, 107, 0.26);
+}
+
+.artist-detail-page .detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.artist-detail-page .content-block,
+.artist-detail-page .side-card {
+    padding: 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.artist-detail-page .sidebar-stack {
+    display: grid;
+    gap: 18px;
+    align-content: start;
+}
+
+.artist-detail-page .block-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.artist-detail-page .section-kicker {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #74b7ff;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.artist-detail-page .section-title {
+    margin: 0;
+    font-size: 1.55rem;
+    font-weight: 800;
+}
+
+.artist-detail-page .count-chip,
+.artist-detail-page .play-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #e8f4ff;
+    font-weight: 700;
+}
+
+.artist-detail-page .song-stack {
+    display: grid;
+    gap: 12px;
+}
+
+.artist-detail-page .song-row {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    gap: 16px;
+    align-items: center;
+    padding: 14px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.artist-detail-page .song-thumb {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    object-fit: cover;
+    display: block;
+}
+
+.artist-detail-page .song-name {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.artist-detail-page .song-meta-line,
+.artist-detail-page .song-submeta {
+    margin: 6px 0 0;
+    color: #b3b3b3;
+    font-size: 0.92rem;
+}
+
+.artist-detail-page .song-submeta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.artist-detail-page .song-tools {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.artist-detail-page .small-button {
+    padding-inline: 16px;
+}
+
+.artist-detail-page .side-card h3 {
+    margin: 0 0 14px;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.artist-detail-page .insight-list,
+.artist-detail-page .nav-links {
+    display: grid;
+    gap: 12px;
+}
+
+.artist-detail-page .insight-item {
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.artist-detail-page .insight-item span {
+    display: block;
+    color: #b3b3b3;
+    font-size: 0.84rem;
+}
+
+.artist-detail-page .insight-item strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.05rem;
+}
+
+.artist-detail-page .nav-link-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    color: #f5f5f5;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.04);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.artist-detail-page .nav-link-card:hover {
+    background: rgba(77, 163, 255, 0.14);
+    transform: translateY(-1px);
+}
+
+.artist-detail-page .albums-block {
+    margin-top: 18px;
+}
+
+.artist-detail-page .album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.artist-detail-page .album-card {
+    overflow: hidden;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.artist-detail-page .album-cover {
+    width: 100%;
+    aspect-ratio: 1.25 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.artist-detail-page .album-copy {
+    padding: 16px;
+}
+
+.artist-detail-page .album-name {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.artist-detail-page .album-meta,
+.artist-detail-page .album-summary {
+    margin: 8px 0 0;
+    color: #b3b3b3;
+}
+
+.artist-detail-page .album-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.artist-detail-page .album-song-list {
+    display: grid;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.artist-detail-page .album-song-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.artist-detail-page .album-song-row span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.artist-detail-page .album-song-row a {
+    color: #74b7ff;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 1120px) {
+    .artist-detail-page .detail-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 780px) {
+    .artist-detail-page .artist-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-detail-page .artist-cover {
+        max-width: 260px;
+    }
+
+    .artist-detail-page .song-row {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-detail-page .song-tools {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+}

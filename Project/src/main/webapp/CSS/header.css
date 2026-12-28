@@ -1,0 +1,173 @@
+.mz-header {
+    margin-bottom: 18px;
+}
+
+.mz-header .header-shell {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr auto;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 18px;
+    background: rgba(18, 18, 18, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(14px);
+}
+
+.mz-header .brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.mz-header .logo-img {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 12px 24px rgba(77, 163, 255, 0.22);
+}
+
+.mz-header .brand-link strong {
+    display: block;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+}
+
+.mz-header .brand-link small {
+    color: #b3b3b3;
+    font-size: 0.78rem;
+}
+
+.mz-header .top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mz-header .top-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    color: #d1d1d1;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid transparent;
+    font-size: 0.92rem;
+    font-weight: 700;
+    transition: background 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.mz-header .top-link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-1px);
+}
+
+.mz-header .user-cluster {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mz-header .plan-chip,
+.mz-header .profile-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mz-header .plan-chip i {
+    font-size: 1.1rem;
+    color: #4da3ff;
+}
+
+.mz-header .plan-chip strong,
+.mz-header .profile-chip strong {
+    display: block;
+    font-size: 0.9rem;
+    line-height: 1.1;
+}
+
+.mz-header .plan-chip small,
+.mz-header .profile-chip small {
+    display: block;
+    color: #b3b3b3;
+    font-size: 0.74rem;
+}
+
+.mz-header .avatar-img {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.mz-header .logout-button,
+.mz-header .auth-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 800;
+    border: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.mz-header .logout-button {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.mz-header .logout-button:hover,
+.mz-header .auth-link:hover {
+    transform: translateY(-1px);
+}
+
+.mz-header .auth-link.ghost {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.mz-header .auth-link.solid {
+    color: #000000;
+    background: #4da3ff;
+}
+
+@media (max-width: 1120px) {
+    .mz-header .header-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .mz-header .top-nav,
+    .mz-header .user-cluster {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 640px) {
+    .mz-header .top-link span,
+    .mz-header .plan-chip small,
+    .mz-header .profile-chip small,
+    .mz-header .brand-link small {
+        display: none;
+    }
+}

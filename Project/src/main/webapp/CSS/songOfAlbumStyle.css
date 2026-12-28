@@ -1,0 +1,202 @@
+.album-detail-page {
+    color: #f5f5f5;
+}
+
+.album-detail-page .album-hero {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 24px;
+    margin-bottom: 22px;
+}
+
+.album-detail-page .album-cover-block {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    padding: 14px;
+    border-radius: 28px;
+    background: linear-gradient(160deg, rgba(77, 163, 255, 0.24), rgba(255, 255, 255, 0.04));
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.album-detail-page .album-cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+    display: block;
+}
+
+.album-detail-page .album-meta-line,
+.album-detail-page .album-artist-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 12px 0 0;
+    color: #d2e7ff;
+    font-weight: 700;
+}
+
+.album-detail-page .album-artist-line {
+    color: #cfd8e6;
+}
+
+.album-detail-page .hero-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.album-detail-page .album-detail-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 18px;
+}
+
+.album-detail-page .track-list-panel,
+.album-detail-page .album-side-panel {
+    padding: 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.album-detail-page .album-side-panel {
+    height: fit-content;
+}
+
+.album-detail-page .section-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.album-detail-page .section-kicker {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #74b7ff;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.album-detail-page .section-head h2,
+.album-detail-page .album-side-panel h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.album-detail-page .count-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #e8f4ff;
+    font-weight: 700;
+}
+
+.album-detail-page .track-stack,
+.album-detail-page .insight-list {
+    display: grid;
+    gap: 12px;
+}
+
+.album-detail-page .track-card {
+    display: grid;
+    grid-template-columns: 56px 74px minmax(0, 1fr) minmax(260px, 340px);
+    gap: 16px;
+    align-items: center;
+    padding: 14px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.album-detail-page .track-index {
+    color: #8ebfff;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.album-detail-page .track-thumb {
+    width: 74px;
+    height: 74px;
+    border-radius: 18px;
+    object-fit: cover;
+    display: block;
+}
+
+.album-detail-page .track-name {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.album-detail-page .track-artist,
+.album-detail-page .track-meta {
+    margin: 6px 0 0;
+    color: #b3b3b3;
+}
+
+.album-detail-page .track-tools {
+    display: grid;
+    gap: 10px;
+    justify-items: end;
+}
+
+.album-detail-page .audio-preview {
+    width: min(100%, 320px);
+    height: 40px;
+}
+
+.album-detail-page .insight-item {
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.album-detail-page .insight-item span {
+    display: block;
+    color: #b3b3b3;
+    font-size: 0.84rem;
+}
+
+.album-detail-page .insight-item strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 1120px) {
+    .album-detail-page .album-detail-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .album-detail-page .track-card {
+        grid-template-columns: 56px 74px minmax(0, 1fr);
+    }
+
+    .album-detail-page .track-tools {
+        grid-column: 1 / -1;
+        justify-items: start;
+    }
+}
+
+@media (max-width: 780px) {
+    .album-detail-page .album-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .album-detail-page .album-cover-block {
+        max-width: 260px;
+    }
+
+    .album-detail-page .track-card {
+        grid-template-columns: 1fr;
+    }
+}

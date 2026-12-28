@@ -1,0 +1,222 @@
+.genre-page {
+    color: #f5f5f5;
+}
+
+.genre-page .catalog-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.genre-page .search-form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex: 1;
+    min-width: min(100%, 360px);
+}
+
+.genre-page .search-field {
+    position: relative;
+    flex: 1;
+}
+
+.genre-page .search-field i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8f8f8f;
+}
+
+.genre-page .search-input {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px 12px 46px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}
+
+.genre-page .search-input::placeholder {
+    color: #8f8f8f;
+}
+
+.genre-page .search-input:focus {
+    outline: none;
+    border-color: rgba(77, 163, 255, 0.6);
+    box-shadow: 0 0 0 4px rgba(77, 163, 255, 0.12);
+}
+
+.genre-page .action-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.genre-page .page-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.genre-page .page-action.primary {
+    background: #4da3ff;
+    color: #000000;
+    border-color: transparent;
+    box-shadow: 0 16px 30px rgba(77, 163, 255, 0.2);
+}
+
+.genre-page .page-action:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.genre-page .page-action.primary:hover {
+    background: #74b7ff;
+}
+
+.genre-page .status-banner {
+    margin-bottom: 14px;
+    padding: 14px 18px;
+    border-radius: 18px;
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.genre-page .status-banner.success {
+    background: rgba(77, 163, 255, 0.13);
+    color: #9df2bc;
+    border: 1px solid rgba(77, 163, 255, 0.18);
+}
+
+.genre-page .status-banner.error {
+    background: rgba(255, 92, 92, 0.12);
+    color: #ffaaaa;
+    border: 1px solid rgba(255, 92, 92, 0.16);
+}
+
+.genre-page .genre-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.genre-page .genre-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.genre-page .genre-card:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.genre-page .genre-cover {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.genre-page .genre-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.genre-page .genre-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+}
+
+.genre-page .genre-title {
+    margin: 0;
+    font-size: 1.08rem;
+    font-weight: 800;
+}
+
+.genre-page .genre-meta {
+    color: #b3b3b3;
+    font-size: 0.9rem;
+}
+
+.genre-page .genre-badges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.genre-page .genre-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    background: rgba(255, 255, 255, 0.06);
+    color: #e8e8e8;
+}
+
+.genre-page .genre-badge.featured {
+    background: rgba(77, 163, 255, 0.14);
+    color: #4da3ff;
+}
+
+.genre-page .genre-badge.hidden {
+    background: rgba(255, 92, 92, 0.14);
+    color: #ff9d9d;
+}
+
+.genre-page .genre-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.genre-page .genre-actions a {
+    flex: 1;
+}
+
+.genre-page .empty-state {
+    padding: 22px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.04);
+    color: #b3b3b3;
+}
+
+@media (max-width: 720px) {
+    .genre-page .catalog-toolbar,
+    .genre-page .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .genre-page .action-group {
+        width: 100%;
+    }
+
+    .genre-page .page-action {
+        width: 100%;
+    }
+}
